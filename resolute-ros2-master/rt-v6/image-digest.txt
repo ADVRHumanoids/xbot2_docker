@@ -1,0 +1,3 @@
+image_id: sha256:6de4e35b7fe1ee12a6bf00e89d85f356f8b6a8d1bde827b995540c2aab7d84c0
+repo_digests:
+  hhcmhub/xbot2-resolute-rt-v6@sha256:6de4e35b7fe1ee12a6bf00e89d85f356f8b6a8d1bde827b995540c2aab7d84c0
