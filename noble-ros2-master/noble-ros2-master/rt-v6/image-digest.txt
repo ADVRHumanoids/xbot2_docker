@@ -1,1 +1,3 @@
-image_id: sha256:bbeacde1550a7f81328ce729dc8d7241690404bbf8757a72c11e873a061c941f
+image_id: sha256:6ba69f3f38e12727c16bfaaad0717203ecbcfe5f9f25976cffd498e1eb870461
+repo_digests:
+  hhcmhub/xbot2-noble-rt-v6@sha256:6ba69f3f38e12727c16bfaaad0717203ecbcfe5f9f25976cffd498e1eb870461

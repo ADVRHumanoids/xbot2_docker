@@ -1,1 +1,3 @@
-image_id: sha256:cd7a765ce9a19ea15cda290cab5c2e5d134c901d58fa52b1e1fd265e239dc030
+image_id: sha256:1373495b9d7fc5f9b0ae994e74a89f1141517f51cd280b8accc197a014c80b0c
+repo_digests:
+  hhcmhub/xbot2-noble-robot@sha256:1373495b9d7fc5f9b0ae994e74a89f1141517f51cd280b8accc197a014c80b0c
